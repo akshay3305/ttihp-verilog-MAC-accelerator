@@ -268,16 +268,6 @@ Multiplier fusion on shared sub-multipliers and the sum-together / sum-apart ide
 
 This rests on a literature and web search, not an exhaustive patent search.
 
----
-
-## References
-
-1. H. Sharma et al., "Bit Fusion: Bit-Level Dynamically Composable Architecture for Accelerating Deep Neural Networks," ISCA 2018.
-2. F. Urbinati and A. Casu, "A Precision-Scalable MAC Unit for Quantized Neural Networks," 2022.
-3. Tiny Tapeout: https://tinytapeout.com
-4. IHP SG13CMOS5L open PDK: https://github.com/IHP-GmbH/IHP-Open-PDK
-
-Check the reference details against the paper's bibliography before publishing.
 
 ---
 
